@@ -147,12 +147,7 @@ CREATE TABLE IF NOT EXISTS registration_requests (
   status VARCHAR(32) NOT NULL DEFAULT 'Pending',
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   reviewed_at DATETIME(3) NULL,
-  pending_phone CHAR(10)
-    GENERATED ALWAYS AS (
-      CASE WHEN status = 'Pending' THEN phone ELSE NULL END
-    ) STORED,
   PRIMARY KEY (gym_id, request_id),
-  UNIQUE KEY registration_requests_pending_phone_unique (gym_id, pending_phone),
   KEY registration_requests_gym_status_idx (gym_id, status),
   CONSTRAINT registration_requests_gym_fk
     FOREIGN KEY (gym_id) REFERENCES gyms (id) ON DELETE CASCADE,
