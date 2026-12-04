@@ -149,7 +149,7 @@ CREATE TABLE IF NOT EXISTS registration_requests (
   reviewed_at DATETIME(3) NULL,
   pending_phone CHAR(10)
     GENERATED ALWAYS AS (
-      CASE WHEN LOWER(status) = 'pending' THEN phone ELSE NULL END
+      CASE WHEN status = 'Pending' THEN phone ELSE NULL END
     ) STORED,
   PRIMARY KEY (gym_id, request_id),
   UNIQUE KEY registration_requests_pending_phone_unique (gym_id, pending_phone),
