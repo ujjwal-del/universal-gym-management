@@ -1,0 +1,5 @@
+USE cuboid_gym;
+
+ALTER TABLE members
+  ADD COLUMN email VARCHAR(254) NOT NULL DEFAULT '' AFTER phone,
+  ADD COLUMN gender VARCHAR(16) NOT NULL DEFAULT '' AFTER email;

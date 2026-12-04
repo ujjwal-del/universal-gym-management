@@ -1,0 +1,81 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background: #f5f7fb;
+}
+
+#root > .MuiBox-root {
+  min-height: 100vh;
+  color: #1e293b !important;
+  background: #f5f7fb !important;
+}
+
+.MuiCard-root {
+  color: #1e293b !important;
+  background: #fff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.045) !important;
+}
+
+.MuiCard-root .MuiTypography-root,
+.MuiDialog-paper .MuiTypography-root {
+  color: #1e293b !important;
+}
+
+.MuiInputBase-root {
+  color: #1e293b !important;
+  background-color: #fff !important;
+}
+
+.MuiInputLabel-root {
+  color: #475569 !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: #cbd5e1 !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #64748b !important;
+}
+
+.MuiButton-outlined {
+  color: #1d4ed8 !important;
+  border-color: #cbd5e1 !important;
+}
+
+.MuiChip-root {
+  color: #334155 !important;
+  background-color: #eef2f7 !important;
+}
+
+.MuiDrawer-paper,
+.MuiAppBar-root {
+  color: #1e293b !important;
+  background: #fff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.MuiTableCell-root {
+  color: #1e293b !important;
+  border-color: #e2e8f0 !important;
+}
+
+.MuiListItemIcon-root,
+.MuiIconButton-root {
+  color: #475569;
+}
+
+@media (max-width: 600px) {
+  .MuiCardContent-root {
+    padding: 16px !important;
+  }
+}
